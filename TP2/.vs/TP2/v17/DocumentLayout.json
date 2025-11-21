@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|c:\\users\\aissi\\onedrive\\documents\\dec_programmation_informatique\\3-troisi\u00E8me_session\\bd_avancer\\tp2\\tp2\\tp2\\controllers\\livrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|solutionrelative:tp2\\controllers\\livrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|c:\\users\\aissi\\onedrive\\documents\\dec_programmation_informatique\\3-troisi\u00E8me_session\\bd_avancer\\tp2\\tp2\\tp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|solutionrelative:tp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|c:\\users\\aissi\\onedrive\\documents\\dec_programmation_informatique\\3-troisi\u00E8me_session\\bd_avancer\\tp2\\tp2\\tp2\\models\\usager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|solutionrelative:tp2\\models\\usager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|c:\\users\\aissi\\onedrive\\documents\\dec_programmation_informatique\\3-troisi\u00E8me_session\\bd_avancer\\tp2\\tp2\\tp2\\models\\livre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|solutionrelative:tp2\\models\\livre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|c:\\users\\aissi\\onedrive\\documents\\dec_programmation_informatique\\3-troisi\u00E8me_session\\bd_avancer\\tp2\\tp2\\tp2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|solutionrelative:tp2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|c:\\users\\aissi\\onedrive\\documents\\dec_programmation_informatique\\3-troisi\u00E8me_session\\bd_avancer\\tp2\\tp2\\tp2\\models\\emprunt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|solutionrelative:tp2\\models\\emprunt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|c:\\users\\aissi\\onedrive\\documents\\dec_programmation_informatique\\3-troisi\u00E8me_session\\bd_avancer\\tp2\\tp2\\tp2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|solutionrelative:tp2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|c:\\users\\aissi\\onedrive\\documents\\dec_programmation_informatique\\3-troisi\u00E8me_session\\bd_avancer\\tp2\\tp2\\tp2\\data\\bibliothequecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|solutionrelative:tp2\\data\\bibliothequecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|c:\\users\\aissi\\onedrive\\documents\\dec_programmation_informatique\\3-troisi\u00E8me_session\\bd_avancer\\tp2\\tp2\\tp2\\repositories\\livrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|solutionrelative:tp2\\repositories\\livrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|c:\\users\\aissi\\onedrive\\documents\\dec_programmation_informatique\\3-troisi\u00E8me_session\\bd_avancer\\tp2\\tp2\\tp2\\tp2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|solutionrelative:tp2\\tp2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|c:\\users\\aissi\\onedrive\\documents\\dec_programmation_informatique\\3-troisi\u00E8me_session\\bd_avancer\\tp2\\tp2\\tp2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63730428-B3FF-4A14-9437-58E36427F648}|TP2\\TP2.csproj|solutionrelative:tp2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LivresController.cs",
+              "DocumentMoniker": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Controllers\\LivresController.cs",
+              "RelativeDocumentMoniker": "TP2\\Controllers\\LivresController.cs",
+              "ToolTip": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Controllers\\LivresController.cs",
+              "RelativeToolTip": "TP2\\Controllers\\LivresController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAcwDcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:59:56.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "TP2\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "TP2\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:51:21.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Emprunt.cs",
+              "DocumentMoniker": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Models\\Emprunt.cs",
+              "RelativeDocumentMoniker": "TP2\\Models\\Emprunt.cs",
+              "ToolTip": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Models\\Emprunt.cs",
+              "RelativeToolTip": "TP2\\Models\\Emprunt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:51:12.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usager.cs",
+              "DocumentMoniker": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Models\\Usager.cs",
+              "RelativeDocumentMoniker": "TP2\\Models\\Usager.cs",
+              "ToolTip": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Models\\Usager.cs",
+              "RelativeToolTip": "TP2\\Models\\Usager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:50:37.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BibliothequeContext.cs",
+              "DocumentMoniker": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Data\\BibliothequeContext.cs",
+              "RelativeDocumentMoniker": "TP2\\Data\\BibliothequeContext.cs",
+              "ToolTip": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Data\\BibliothequeContext.cs",
+              "RelativeToolTip": "TP2\\Data\\BibliothequeContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:49:18.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\appsettings.json",
+              "RelativeDocumentMoniker": "TP2\\appsettings.json",
+              "ToolTip": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\appsettings.json",
+              "RelativeToolTip": "TP2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-20T23:45:14.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Program.cs",
+              "RelativeDocumentMoniker": "TP2\\Program.cs",
+              "ToolTip": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Program.cs",
+              "RelativeToolTip": "TP2\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T23:28:14.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Livre.cs",
+              "DocumentMoniker": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Models\\Livre.cs",
+              "RelativeDocumentMoniker": "TP2\\Models\\Livre.cs",
+              "ToolTip": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Models\\Livre.cs",
+              "RelativeToolTip": "TP2\\Models\\Livre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T22:50:42.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LivreRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Repositories\\LivreRepository.cs",
+              "RelativeDocumentMoniker": "TP2\\Repositories\\LivreRepository.cs",
+              "ToolTip": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Repositories\\LivreRepository.cs",
+              "RelativeToolTip": "TP2\\Repositories\\LivreRepository.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T22:51:41.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TP2",
+              "DocumentMoniker": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\TP2.csproj",
+              "RelativeDocumentMoniker": "TP2\\TP2.csproj",
+              "ToolTip": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\TP2.csproj",
+              "RelativeToolTip": "TP2\\TP2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-20T22:44:50.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TP2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\aissi\\OneDrive\\Documents\\DEC_PROGRAMMATION_INFORMATIQUE\\3-Troisi\u00E8me_SESSION\\BD_AVANCER\\TP2\\TP2\\TP2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TP2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T22:44:07.584Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
